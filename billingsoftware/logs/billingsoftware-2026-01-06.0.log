@@ -1,0 +1,376 @@
+2026-01-06T09:58:54.880+07:00  INFO 3628 --- [billingsoftware] [restartedMain] c.b.b.BillingsoftwareApplication         : Starting BillingsoftwareApplication using Java 21.0.7 with PID 3628 (D:\billingsoftware\target\classes started by TUF in D:\billingsoftware)
+2026-01-06T09:58:54.880+07:00  INFO 3628 --- [billingsoftware] [restartedMain] c.b.b.BillingsoftwareApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-01-06T09:58:55.065+07:00  INFO 3628 --- [billingsoftware] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-06T09:58:55.078+07:00  INFO 3628 --- [billingsoftware] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 1 JPA repository interface.
+2026-01-06T09:58:55.248+07:00  INFO 3628 --- [billingsoftware] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-01-06T09:58:55.248+07:00  INFO 3628 --- [billingsoftware] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-06T09:58:55.248+07:00  INFO 3628 --- [billingsoftware] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-06T09:58:55.278+07:00  INFO 3628 --- [billingsoftware] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 395 ms
+2026-01-06T09:58:55.328+07:00  INFO 3628 --- [billingsoftware] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-06T09:58:55.368+07:00  INFO 3628 --- [billingsoftware] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-06T09:58:55.368+07:00  INFO 3628 --- [billingsoftware] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-01-06T09:58:55.388+07:00  INFO 3628 --- [billingsoftware] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@49464a38
+2026-01-06T09:58:55.388+07:00  INFO 3628 --- [billingsoftware] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-01-06T09:58:55.394+07:00  INFO 3628 --- [billingsoftware] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/possoft]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: possoft/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-06T09:58:55.445+07:00  INFO 3628 --- [billingsoftware] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-06T09:58:55.455+07:00  INFO 3628 --- [billingsoftware] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-06T09:58:55.557+07:00  WARN 3628 --- [billingsoftware] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-06T09:58:55.679+07:00  INFO 3628 --- [billingsoftware] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/api/v1.0'
+2026-01-06T09:58:55.683+07:00  INFO 3628 --- [billingsoftware] [restartedMain] c.b.b.BillingsoftwareApplication         : Started BillingsoftwareApplication in 0.873 seconds (process running for 227.158)
+2026-01-06T09:58:55.685+07:00  INFO 3628 --- [billingsoftware] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-01-06T10:00:18.408+07:00  INFO 3628 --- [billingsoftware] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (0 additions, 0 deletions, 2 modifications)
+2026-01-06T10:00:18.408+07:00  INFO 3628 --- [billingsoftware] [Thread-9] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-06T10:00:18.408+07:00  INFO 3628 --- [billingsoftware] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-01-06T10:00:18.424+07:00  INFO 3628 --- [billingsoftware] [Thread-9] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-06T10:00:18.424+07:00  INFO 3628 --- [billingsoftware] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2026-01-06T10:00:18.424+07:00  INFO 3628 --- [billingsoftware] [Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2026-01-06T10:00:18.520+07:00  INFO 3628 --- [billingsoftware] [restartedMain] c.b.b.BillingsoftwareApplication         : Starting BillingsoftwareApplication using Java 21.0.7 with PID 3628 (D:\billingsoftware\target\classes started by TUF in D:\billingsoftware)
+2026-01-06T10:00:18.520+07:00  INFO 3628 --- [billingsoftware] [restartedMain] c.b.b.BillingsoftwareApplication         : The following 1 profile is active: "prod"
+2026-01-06T10:00:18.709+07:00  INFO 3628 --- [billingsoftware] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-06T10:00:18.720+07:00  INFO 3628 --- [billingsoftware] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 1 JPA repository interface.
+2026-01-06T10:00:18.836+07:00  INFO 3628 --- [billingsoftware] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-01-06T10:00:18.838+07:00  INFO 3628 --- [billingsoftware] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-06T10:00:18.838+07:00  INFO 3628 --- [billingsoftware] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-06T10:00:18.864+07:00  INFO 3628 --- [billingsoftware] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 344 ms
+2026-01-06T10:00:18.912+07:00  INFO 3628 --- [billingsoftware] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-06T10:00:18.943+07:00  INFO 3628 --- [billingsoftware] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-06T10:00:18.943+07:00  INFO 3628 --- [billingsoftware] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-01-06T10:00:18.964+07:00  INFO 3628 --- [billingsoftware] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7836e56e
+2026-01-06T10:00:18.964+07:00  INFO 3628 --- [billingsoftware] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-01-06T10:00:18.964+07:00  INFO 3628 --- [billingsoftware] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/possoft]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: possoft/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-06T10:00:19.006+07:00  INFO 3628 --- [billingsoftware] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-06T10:00:19.022+07:00  INFO 3628 --- [billingsoftware] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-06T10:00:19.139+07:00  WARN 3628 --- [billingsoftware] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-06T10:00:19.239+07:00  INFO 3628 --- [billingsoftware] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/api/v1.0'
+2026-01-06T10:00:19.239+07:00  INFO 3628 --- [billingsoftware] [restartedMain] c.b.b.BillingsoftwareApplication         : Started BillingsoftwareApplication in 0.767 seconds (process running for 310.721)
+2026-01-06T10:00:19.239+07:00  INFO 3628 --- [billingsoftware] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-01-06T10:00:46.882+07:00  INFO 3628 --- [billingsoftware] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-06T10:00:46.894+07:00  INFO 3628 --- [billingsoftware] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-01-06T10:00:46.897+07:00  INFO 3628 --- [billingsoftware] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-06T10:00:46.898+07:00  INFO 3628 --- [billingsoftware] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2026-01-06T10:00:46.903+07:00  INFO 3628 --- [billingsoftware] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+2026-01-06T10:00:49.708+07:00  INFO 11004 --- [billingsoftware] [restartedMain] c.b.b.BillingsoftwareApplication         : Starting BillingsoftwareApplication using Java 21.0.7 with PID 11004 (D:\billingsoftware\target\classes started by TUF in D:\billingsoftware)
+2026-01-06T10:00:49.713+07:00  INFO 11004 --- [billingsoftware] [restartedMain] c.b.b.BillingsoftwareApplication         : The following 1 profile is active: "prod"
+2026-01-06T10:00:49.772+07:00  INFO 11004 --- [billingsoftware] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-06T10:00:49.772+07:00  INFO 11004 --- [billingsoftware] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-06T10:00:50.489+07:00  INFO 11004 --- [billingsoftware] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-06T10:00:50.554+07:00  INFO 11004 --- [billingsoftware] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 54 ms. Found 1 JPA repository interface.
+2026-01-06T10:00:51.187+07:00  INFO 11004 --- [billingsoftware] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-01-06T10:00:51.203+07:00  INFO 11004 --- [billingsoftware] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-06T10:00:51.204+07:00  INFO 11004 --- [billingsoftware] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-06T10:00:51.261+07:00  INFO 11004 --- [billingsoftware] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1488 ms
+2026-01-06T10:00:51.444+07:00  INFO 11004 --- [billingsoftware] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-06T10:00:51.507+07:00  INFO 11004 --- [billingsoftware] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-06T10:00:52.184+07:00  INFO 11004 --- [billingsoftware] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-06T10:00:52.231+07:00  INFO 11004 --- [billingsoftware] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-06T10:00:52.691+07:00  INFO 11004 --- [billingsoftware] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@468c6169
+2026-01-06T10:00:52.693+07:00  INFO 11004 --- [billingsoftware] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-06T10:00:52.815+07:00  INFO 11004 --- [billingsoftware] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/possoft]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: possoft/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-06T10:00:54.093+07:00  INFO 11004 --- [billingsoftware] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-06T10:00:54.185+07:00  INFO 11004 --- [billingsoftware] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-06T10:00:54.298+07:00  INFO 11004 --- [billingsoftware] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-06T10:00:54.609+07:00  WARN 11004 --- [billingsoftware] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-06T10:00:55.022+07:00  INFO 11004 --- [billingsoftware] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/api/v1.0'
+2026-01-06T10:00:55.030+07:00  INFO 11004 --- [billingsoftware] [restartedMain] c.b.b.BillingsoftwareApplication         : Started BillingsoftwareApplication in 5.957 seconds (process running for 6.902)
+2026-01-06T10:01:29.155+07:00  INFO 11004 --- [billingsoftware] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-06T10:01:29.168+07:00  INFO 11004 --- [billingsoftware] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-01-06T10:01:29.174+07:00  INFO 11004 --- [billingsoftware] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-06T10:01:29.180+07:00  INFO 11004 --- [billingsoftware] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-06T10:01:29.191+07:00  INFO 11004 --- [billingsoftware] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-01-06T10:01:32.062+07:00  INFO 3504 --- [billingsoftware] [restartedMain] c.b.b.BillingsoftwareApplication         : Starting BillingsoftwareApplication using Java 21.0.7 with PID 3504 (D:\billingsoftware\target\classes started by TUF in D:\billingsoftware)
+2026-01-06T10:01:32.065+07:00  INFO 3504 --- [billingsoftware] [restartedMain] c.b.b.BillingsoftwareApplication         : The following 1 profile is active: "dev"
+2026-01-06T10:01:32.122+07:00  INFO 3504 --- [billingsoftware] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-06T10:01:32.834+07:00  INFO 3504 --- [billingsoftware] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-06T10:01:32.899+07:00  INFO 3504 --- [billingsoftware] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 54 ms. Found 1 JPA repository interface.
+2026-01-06T10:01:33.514+07:00  INFO 3504 --- [billingsoftware] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-01-06T10:01:33.533+07:00  INFO 3504 --- [billingsoftware] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-06T10:01:33.533+07:00  INFO 3504 --- [billingsoftware] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-06T10:01:33.596+07:00  INFO 3504 --- [billingsoftware] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1473 ms
+2026-01-06T10:01:33.604+07:00 TRACE 3504 --- [billingsoftware] [restartedMain] o.s.b.w.s.ServletContextInitializerBeans : Added existing Servlet initializer bean 'dispatcherServletRegistration'; order=2147483647, resource=class path resource [org/springframework/boot/webmvc/autoconfigure/DispatcherServletAutoConfiguration$DispatcherServletRegistrationConfiguration.class]
+2026-01-06T10:01:33.616+07:00 TRACE 3504 --- [billingsoftware] [restartedMain] o.s.b.w.s.ServletContextInitializerBeans : Created Filter initializer for bean 'characterEncodingFilter'; order=-2147483648, resource=class path resource [org/springframework/boot/servlet/autoconfigure/HttpEncodingAutoConfiguration.class]
+2026-01-06T10:01:33.617+07:00 TRACE 3504 --- [billingsoftware] [restartedMain] o.s.b.w.s.ServletContextInitializerBeans : Created Filter initializer for bean 'formContentFilter'; order=-9900, resource=class path resource [org/springframework/boot/webmvc/autoconfigure/WebMvcAutoConfiguration.class]
+2026-01-06T10:01:33.617+07:00 TRACE 3504 --- [billingsoftware] [restartedMain] o.s.b.w.s.ServletContextInitializerBeans : Created Filter initializer for bean 'requestContextFilter'; order=-105, resource=class path resource [org/springframework/boot/webmvc/autoconfigure/WebMvcAutoConfiguration$WebMvcAutoConfigurationAdapter.class]
+2026-01-06T10:01:33.622+07:00 DEBUG 3504 --- [billingsoftware] [restartedMain] o.s.b.w.s.ServletContextInitializerBeans : Mapping filters: characterEncodingFilter urls=[/*] order=-2147483648, formContentFilter urls=[/*] order=-9900, requestContextFilter urls=[/*] order=-105
+2026-01-06T10:01:33.622+07:00 DEBUG 3504 --- [billingsoftware] [restartedMain] o.s.b.w.s.ServletContextInitializerBeans : Mapping servlets: dispatcherServlet urls=[/]
+2026-01-06T10:01:33.802+07:00  INFO 3504 --- [billingsoftware] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-06T10:01:33.870+07:00  INFO 3504 --- [billingsoftware] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-06T10:01:34.489+07:00  INFO 3504 --- [billingsoftware] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-06T10:01:34.538+07:00  INFO 3504 --- [billingsoftware] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-06T10:01:34.949+07:00  INFO 3504 --- [billingsoftware] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2436916f
+2026-01-06T10:01:34.951+07:00  INFO 3504 --- [billingsoftware] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-06T10:01:35.050+07:00  INFO 3504 --- [billingsoftware] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/possoft]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: possoft/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-06T10:01:36.158+07:00  INFO 3504 --- [billingsoftware] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-06T10:01:36.257+07:00  INFO 3504 --- [billingsoftware] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-06T10:01:36.363+07:00  INFO 3504 --- [billingsoftware] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-06T10:01:36.657+07:00  WARN 3504 --- [billingsoftware] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-06T10:01:36.757+07:00 TRACE 3504 --- [billingsoftware] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerMapping : 
+	c.b.b.c.CategoryController:
+	{DELETE [/categories/{categoryId}]}: remove(String)
+	{GET [/categories]}: fetchCategories()
+	{POST [/categories]}: addCategory(String,MultipartFile)
+2026-01-06T10:01:36.764+07:00 TRACE 3504 --- [billingsoftware] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerMapping : 
+	o.s.b.w.a.e.BasicErrorController:
+	{ [/error]}: error(HttpServletRequest)
+	{ [/error], produces [text/html]}: errorHtml(HttpServletRequest,HttpServletResponse)
+2026-01-06T10:01:36.767+07:00 DEBUG 3504 --- [billingsoftware] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerMapping : 5 mappings in 'requestMappingHandlerMapping'
+2026-01-06T10:01:36.774+07:00 DEBUG 3504 --- [billingsoftware] [restartedMain] o.s.w.s.h.BeanNameUrlHandlerMapping      : Detected 0 mappings in 'beanNameHandlerMapping'
+2026-01-06T10:01:36.783+07:00 TRACE 3504 --- [billingsoftware] [restartedMain] o.s.w.s.f.support.RouterFunctionMapping  : 0 RouterFunction(s) in 'routerFunctionMapping'
+2026-01-06T10:01:36.800+07:00 TRACE 3504 --- [billingsoftware] [restartedMain] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped [/webjars/**] onto ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/]]
+2026-01-06T10:01:36.801+07:00 TRACE 3504 --- [billingsoftware] [restartedMain] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped [/**] onto ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-01-06T10:01:36.801+07:00 DEBUG 3504 --- [billingsoftware] [restartedMain] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-01-06T10:01:36.827+07:00 DEBUG 3504 --- [billingsoftware] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-01-06T10:01:36.877+07:00 DEBUG 3504 --- [billingsoftware] [restartedMain] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-01-06T10:01:37.044+07:00  INFO 3504 --- [billingsoftware] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/api/v1.0'
+2026-01-06T10:01:37.051+07:00  INFO 3504 --- [billingsoftware] [restartedMain] c.b.b.BillingsoftwareApplication         : Started BillingsoftwareApplication in 5.65 seconds (process running for 6.639)
+2026-01-06T10:04:31.953+07:00  INFO 3504 --- [billingsoftware] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-06T10:04:31.969+07:00  INFO 3504 --- [billingsoftware] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-01-06T10:04:31.976+07:00  INFO 3504 --- [billingsoftware] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-06T10:04:31.981+07:00  INFO 3504 --- [billingsoftware] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-06T10:04:31.993+07:00  INFO 3504 --- [billingsoftware] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-01-06T10:08:49.366+07:00  INFO 24328 --- [billingsoftware] [main] c.b.b.BillingsoftwareApplicationTests    : Starting BillingsoftwareApplicationTests using Java 21.0.7 with PID 24328 (started by TUF in D:\billingsoftware)
+2026-01-06T10:08:49.370+07:00  INFO 24328 --- [billingsoftware] [main] c.b.b.BillingsoftwareApplicationTests    : The following 1 profile is active: "prod"
+2026-01-06T10:08:50.232+07:00  INFO 24328 --- [billingsoftware] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-06T10:08:50.304+07:00  INFO 24328 --- [billingsoftware] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 59 ms. Found 1 JPA repository interface.
+2026-01-06T10:08:50.868+07:00  INFO 24328 --- [billingsoftware] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-06T10:08:50.958+07:00  INFO 24328 --- [billingsoftware] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-06T10:08:51.648+07:00  INFO 24328 --- [billingsoftware] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-06T10:08:51.689+07:00  INFO 24328 --- [billingsoftware] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-06T10:08:52.207+07:00  INFO 24328 --- [billingsoftware] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2f4545c6
+2026-01-06T10:08:52.209+07:00  INFO 24328 --- [billingsoftware] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-06T10:08:52.330+07:00  INFO 24328 --- [billingsoftware] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/possoft]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: possoft/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-06T10:08:53.549+07:00  INFO 24328 --- [billingsoftware] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-06T10:08:53.623+07:00  INFO 24328 --- [billingsoftware] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-06T10:08:53.747+07:00  INFO 24328 --- [billingsoftware] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-06T10:08:54.117+07:00  WARN 24328 --- [billingsoftware] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-06T10:08:54.577+07:00  INFO 24328 --- [billingsoftware] [main] c.b.b.BillingsoftwareApplicationTests    : Started BillingsoftwareApplicationTests in 5.714 seconds (process running for 7.71)
+2026-01-06T10:08:55.221+07:00  INFO 24328 --- [billingsoftware] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-06T10:08:55.224+07:00  INFO 24328 --- [billingsoftware] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-06T10:08:55.237+07:00  INFO 24328 --- [billingsoftware] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-01-06T10:28:16.573+07:00  INFO 30952 --- [billingsoftware] [restartedMain] c.b.b.BillingsoftwareApplication         : Starting BillingsoftwareApplication using Java 21.0.7 with PID 30952 (D:\billingsoftware\target\classes started by TUF in D:\billingsoftware)
+2026-01-06T10:28:16.577+07:00  INFO 30952 --- [billingsoftware] [restartedMain] c.b.b.BillingsoftwareApplication         : The following 1 profile is active: "dev"
+2026-01-06T10:28:16.635+07:00  INFO 30952 --- [billingsoftware] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-06T10:28:17.344+07:00  INFO 30952 --- [billingsoftware] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-06T10:28:17.418+07:00  INFO 30952 --- [billingsoftware] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 61 ms. Found 1 JPA repository interface.
+2026-01-06T10:28:18.075+07:00  INFO 30952 --- [billingsoftware] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-01-06T10:28:18.093+07:00  INFO 30952 --- [billingsoftware] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-06T10:28:18.093+07:00  INFO 30952 --- [billingsoftware] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-06T10:28:18.154+07:00  INFO 30952 --- [billingsoftware] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1518 ms
+2026-01-06T10:28:18.164+07:00 TRACE 30952 --- [billingsoftware] [restartedMain] o.s.b.w.s.ServletContextInitializerBeans : Added existing Servlet initializer bean 'dispatcherServletRegistration'; order=2147483647, resource=class path resource [org/springframework/boot/webmvc/autoconfigure/DispatcherServletAutoConfiguration$DispatcherServletRegistrationConfiguration.class]
+2026-01-06T10:28:18.178+07:00 TRACE 30952 --- [billingsoftware] [restartedMain] o.s.b.w.s.ServletContextInitializerBeans : Created Filter initializer for bean 'characterEncodingFilter'; order=-2147483648, resource=class path resource [org/springframework/boot/servlet/autoconfigure/HttpEncodingAutoConfiguration.class]
+2026-01-06T10:28:18.178+07:00 TRACE 30952 --- [billingsoftware] [restartedMain] o.s.b.w.s.ServletContextInitializerBeans : Created Filter initializer for bean 'formContentFilter'; order=-9900, resource=class path resource [org/springframework/boot/webmvc/autoconfigure/WebMvcAutoConfiguration.class]
+2026-01-06T10:28:18.178+07:00 TRACE 30952 --- [billingsoftware] [restartedMain] o.s.b.w.s.ServletContextInitializerBeans : Created Filter initializer for bean 'requestContextFilter'; order=-105, resource=class path resource [org/springframework/boot/webmvc/autoconfigure/WebMvcAutoConfiguration$WebMvcAutoConfigurationAdapter.class]
+2026-01-06T10:28:18.183+07:00 DEBUG 30952 --- [billingsoftware] [restartedMain] o.s.b.w.s.ServletContextInitializerBeans : Mapping filters: characterEncodingFilter urls=[/*] order=-2147483648, formContentFilter urls=[/*] order=-9900, requestContextFilter urls=[/*] order=-105
+2026-01-06T10:28:18.183+07:00 DEBUG 30952 --- [billingsoftware] [restartedMain] o.s.b.w.s.ServletContextInitializerBeans : Mapping servlets: dispatcherServlet urls=[/]
+2026-01-06T10:28:18.373+07:00  INFO 30952 --- [billingsoftware] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-06T10:28:18.463+07:00  INFO 30952 --- [billingsoftware] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-06T10:28:19.093+07:00  INFO 30952 --- [billingsoftware] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-06T10:28:19.142+07:00  INFO 30952 --- [billingsoftware] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-06T10:28:19.574+07:00  INFO 30952 --- [billingsoftware] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1ac874f1
+2026-01-06T10:28:19.577+07:00  INFO 30952 --- [billingsoftware] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-06T10:28:19.681+07:00  INFO 30952 --- [billingsoftware] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/possoft]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: possoft/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-06T10:28:20.794+07:00  INFO 30952 --- [billingsoftware] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-06T10:28:20.876+07:00  INFO 30952 --- [billingsoftware] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-06T10:28:21.012+07:00  INFO 30952 --- [billingsoftware] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-06T10:28:21.293+07:00  WARN 30952 --- [billingsoftware] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-06T10:28:21.387+07:00 TRACE 30952 --- [billingsoftware] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerMapping : 
+	c.b.b.c.CategoryController:
+	{DELETE [/categories/{categoryId}]}: remove(String)
+	{GET [/categories]}: fetchCategories()
+	{POST [/categories]}: addCategory(String,MultipartFile)
+2026-01-06T10:28:21.393+07:00 TRACE 30952 --- [billingsoftware] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerMapping : 
+	o.s.b.w.a.e.BasicErrorController:
+	{ [/error]}: error(HttpServletRequest)
+	{ [/error], produces [text/html]}: errorHtml(HttpServletRequest,HttpServletResponse)
+2026-01-06T10:28:21.396+07:00 DEBUG 30952 --- [billingsoftware] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerMapping : 5 mappings in 'requestMappingHandlerMapping'
+2026-01-06T10:28:21.404+07:00 DEBUG 30952 --- [billingsoftware] [restartedMain] o.s.w.s.h.BeanNameUrlHandlerMapping      : Detected 0 mappings in 'beanNameHandlerMapping'
+2026-01-06T10:28:21.409+07:00 TRACE 30952 --- [billingsoftware] [restartedMain] o.s.w.s.f.support.RouterFunctionMapping  : 0 RouterFunction(s) in 'routerFunctionMapping'
+2026-01-06T10:28:21.424+07:00 TRACE 30952 --- [billingsoftware] [restartedMain] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped [/webjars/**] onto ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/]]
+2026-01-06T10:28:21.426+07:00 TRACE 30952 --- [billingsoftware] [restartedMain] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped [/**] onto ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-01-06T10:28:21.426+07:00 DEBUG 30952 --- [billingsoftware] [restartedMain] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-01-06T10:28:21.450+07:00 DEBUG 30952 --- [billingsoftware] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-01-06T10:28:21.505+07:00 DEBUG 30952 --- [billingsoftware] [restartedMain] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-01-06T10:28:21.683+07:00  INFO 30952 --- [billingsoftware] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/api/v1.0'
+2026-01-06T10:28:21.691+07:00  INFO 30952 --- [billingsoftware] [restartedMain] c.b.b.BillingsoftwareApplication         : Started BillingsoftwareApplication in 5.782 seconds (process running for 6.812)
+2026-01-06T10:28:25.857+07:00  INFO 30952 --- [billingsoftware] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-06T10:28:25.868+07:00  INFO 30952 --- [billingsoftware] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-01-06T10:28:25.873+07:00  INFO 30952 --- [billingsoftware] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-06T10:28:25.877+07:00  INFO 30952 --- [billingsoftware] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-06T10:28:25.886+07:00  INFO 30952 --- [billingsoftware] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-01-06T10:36:51.331+07:00  INFO 7428 --- [billingsoftware] [main] c.b.b.BillingsoftwareApplicationTests    : Starting BillingsoftwareApplicationTests using Java 24.0.2 with PID 7428 (started by TUF in D:\billingsoftware)
+2026-01-06T10:36:51.334+07:00  INFO 7428 --- [billingsoftware] [main] c.b.b.BillingsoftwareApplicationTests    : The following 1 profile is active: "prod"
+2026-01-06T10:36:52.436+07:00  INFO 7428 --- [billingsoftware] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-06T10:36:52.526+07:00  INFO 7428 --- [billingsoftware] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 72 ms. Found 1 JPA repository interface.
+2026-01-06T10:36:53.174+07:00  INFO 7428 --- [billingsoftware] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-06T10:36:53.259+07:00  INFO 7428 --- [billingsoftware] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-06T10:36:54.117+07:00  INFO 7428 --- [billingsoftware] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-06T10:36:54.171+07:00  INFO 7428 --- [billingsoftware] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-06T10:36:54.713+07:00  INFO 7428 --- [billingsoftware] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3c6fc4cd
+2026-01-06T10:36:54.716+07:00  INFO 7428 --- [billingsoftware] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-06T10:36:54.853+07:00  INFO 7428 --- [billingsoftware] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/possoft]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: possoft/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-06T10:36:56.137+07:00  INFO 7428 --- [billingsoftware] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-06T10:36:56.239+07:00  INFO 7428 --- [billingsoftware] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-06T10:36:56.493+07:00  INFO 7428 --- [billingsoftware] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-06T10:36:57.583+07:00  WARN 7428 --- [billingsoftware] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-06T10:36:58.390+07:00  INFO 7428 --- [billingsoftware] [main] c.b.b.BillingsoftwareApplicationTests    : Started BillingsoftwareApplicationTests in 7.604 seconds (process running for 9.444)
+2026-01-06T10:36:59.028+07:00  INFO 7428 --- [billingsoftware] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-06T10:36:59.035+07:00  INFO 7428 --- [billingsoftware] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-06T10:36:59.054+07:00  INFO 7428 --- [billingsoftware] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-01-06T10:47:03.627+07:00  INFO 18776 --- [billingsoftware] [restartedMain] c.b.b.BillingsoftwareApplication         : Starting BillingsoftwareApplication using Java 21.0.7 with PID 18776 (D:\billingsoftware\target\classes started by TUF in D:\billingsoftware)
+2026-01-06T10:47:03.634+07:00  INFO 18776 --- [billingsoftware] [restartedMain] c.b.b.BillingsoftwareApplication         : The following 1 profile is active: "dev"
+2026-01-06T10:47:03.711+07:00  INFO 18776 --- [billingsoftware] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-06T10:47:04.581+07:00  INFO 18776 --- [billingsoftware] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-06T10:47:04.672+07:00  INFO 18776 --- [billingsoftware] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 73 ms. Found 1 JPA repository interface.
+2026-01-06T10:47:05.423+07:00  INFO 18776 --- [billingsoftware] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-01-06T10:47:05.445+07:00  INFO 18776 --- [billingsoftware] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-06T10:47:05.446+07:00  INFO 18776 --- [billingsoftware] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-06T10:47:05.526+07:00  INFO 18776 --- [billingsoftware] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1813 ms
+2026-01-06T10:47:05.534+07:00 TRACE 18776 --- [billingsoftware] [restartedMain] o.s.b.w.s.ServletContextInitializerBeans : Added existing Servlet initializer bean 'dispatcherServletRegistration'; order=2147483647, resource=class path resource [org/springframework/boot/webmvc/autoconfigure/DispatcherServletAutoConfiguration$DispatcherServletRegistrationConfiguration.class]
+2026-01-06T10:47:05.551+07:00 TRACE 18776 --- [billingsoftware] [restartedMain] o.s.b.w.s.ServletContextInitializerBeans : Created Filter initializer for bean 'characterEncodingFilter'; order=-2147483648, resource=class path resource [org/springframework/boot/servlet/autoconfigure/HttpEncodingAutoConfiguration.class]
+2026-01-06T10:47:05.552+07:00 TRACE 18776 --- [billingsoftware] [restartedMain] o.s.b.w.s.ServletContextInitializerBeans : Created Filter initializer for bean 'formContentFilter'; order=-9900, resource=class path resource [org/springframework/boot/webmvc/autoconfigure/WebMvcAutoConfiguration.class]
+2026-01-06T10:47:05.553+07:00 TRACE 18776 --- [billingsoftware] [restartedMain] o.s.b.w.s.ServletContextInitializerBeans : Created Filter initializer for bean 'requestContextFilter'; order=-105, resource=class path resource [org/springframework/boot/webmvc/autoconfigure/WebMvcAutoConfiguration$WebMvcAutoConfigurationAdapter.class]
+2026-01-06T10:47:05.559+07:00 DEBUG 18776 --- [billingsoftware] [restartedMain] o.s.b.w.s.ServletContextInitializerBeans : Mapping filters: characterEncodingFilter urls=[/*] order=-2147483648, formContentFilter urls=[/*] order=-9900, requestContextFilter urls=[/*] order=-105
+2026-01-06T10:47:05.560+07:00 DEBUG 18776 --- [billingsoftware] [restartedMain] o.s.b.w.s.ServletContextInitializerBeans : Mapping servlets: dispatcherServlet urls=[/]
+2026-01-06T10:47:05.774+07:00  INFO 18776 --- [billingsoftware] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-06T10:47:05.870+07:00  INFO 18776 --- [billingsoftware] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-06T10:47:06.610+07:00  INFO 18776 --- [billingsoftware] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-06T10:47:06.665+07:00  INFO 18776 --- [billingsoftware] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-06T10:47:07.224+07:00  INFO 18776 --- [billingsoftware] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6583fed3
+2026-01-06T10:47:07.226+07:00  INFO 18776 --- [billingsoftware] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-06T10:47:07.362+07:00  INFO 18776 --- [billingsoftware] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/possoft]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.44
+	Default catalog/schema: possoft/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-06T10:47:08.785+07:00  INFO 18776 --- [billingsoftware] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-06T10:47:08.873+07:00  INFO 18776 --- [billingsoftware] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-06T10:47:09.033+07:00  INFO 18776 --- [billingsoftware] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-06T10:47:09.397+07:00  WARN 18776 --- [billingsoftware] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-06T10:47:09.509+07:00 TRACE 18776 --- [billingsoftware] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerMapping : 
+	c.b.b.c.CategoryController:
+	{DELETE [/categories/{categoryId}]}: remove(String)
+	{GET [/categories]}: fetchCategories()
+	{POST [/categories]}: addCategory(String,MultipartFile)
+2026-01-06T10:47:09.516+07:00 TRACE 18776 --- [billingsoftware] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerMapping : 
+	o.s.b.w.a.e.BasicErrorController:
+	{ [/error]}: error(HttpServletRequest)
+	{ [/error], produces [text/html]}: errorHtml(HttpServletRequest,HttpServletResponse)
+2026-01-06T10:47:09.519+07:00 DEBUG 18776 --- [billingsoftware] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerMapping : 5 mappings in 'requestMappingHandlerMapping'
+2026-01-06T10:47:09.526+07:00 DEBUG 18776 --- [billingsoftware] [restartedMain] o.s.w.s.h.BeanNameUrlHandlerMapping      : Detected 0 mappings in 'beanNameHandlerMapping'
+2026-01-06T10:47:09.534+07:00 TRACE 18776 --- [billingsoftware] [restartedMain] o.s.w.s.f.support.RouterFunctionMapping  : 0 RouterFunction(s) in 'routerFunctionMapping'
+2026-01-06T10:47:09.555+07:00 TRACE 18776 --- [billingsoftware] [restartedMain] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped [/webjars/**] onto ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/]]
+2026-01-06T10:47:09.555+07:00 TRACE 18776 --- [billingsoftware] [restartedMain] o.s.w.s.handler.SimpleUrlHandlerMapping  : Mapped [/**] onto ResourceHttpRequestHandler [classpath [META-INF/resources/], classpath [resources/], classpath [static/], classpath [public/], ServletContext [/]]
+2026-01-06T10:47:09.555+07:00 DEBUG 18776 --- [billingsoftware] [restartedMain] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-01-06T10:47:09.586+07:00 DEBUG 18776 --- [billingsoftware] [restartedMain] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-01-06T10:47:09.644+07:00 DEBUG 18776 --- [billingsoftware] [restartedMain] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-01-06T10:47:09.857+07:00  INFO 18776 --- [billingsoftware] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/api/v1.0'
+2026-01-06T10:47:09.865+07:00  INFO 18776 --- [billingsoftware] [restartedMain] c.b.b.BillingsoftwareApplication         : Started BillingsoftwareApplication in 6.994 seconds (process running for 8.229)
+2026-01-06T10:55:18.206+07:00  WARN 18776 --- [billingsoftware] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m40s800ms319µs300ns).
+2026-01-06T10:55:52.522+07:00  INFO 18776 --- [billingsoftware] [http-nio-8080-exec-1] o.a.c.c.C.[.[localhost].[/api/v1.0]      : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-06T10:55:52.524+07:00  INFO 18776 --- [billingsoftware] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-06T10:55:52.524+07:00 TRACE 18776 --- [billingsoftware] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.multipart.support.StandardServletMultipartResolver@116817cd
+2026-01-06T10:55:52.524+07:00 TRACE 18776 --- [billingsoftware] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.i18n.AcceptHeaderLocaleResolver@3f56fea
+2026-01-06T10:55:52.526+07:00 TRACE 18776 --- [billingsoftware] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected DefaultRequestToViewNameTranslator
+2026-01-06T10:55:52.526+07:00 TRACE 18776 --- [billingsoftware] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected SessionFlashMapManager
+2026-01-06T10:55:52.528+07:00 DEBUG 18776 --- [billingsoftware] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-01-06T10:55:52.528+07:00  INFO 18776 --- [billingsoftware] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-01-06T10:55:52.538+07:00 TRACE 18776 --- [billingsoftware] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : POST "/api/v1.0/categories", parameters={multipart}, headers={masked} in DispatcherServlet 'dispatcherServlet'
+2026-01-06T10:55:52.604+07:00 TRACE 18776 --- [billingsoftware] [http-nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to com.billingsoftware.billingsoftware.controller.CategoryController#addCategory(String, MultipartFile)
+2026-01-06T10:55:52.644+07:00 TRACE 18776 --- [billingsoftware] [http-nio-8080-exec-1] .m.m.a.RequestPartMethodArgumentResolver : Read "application/octet-stream" to ["{
+  "name": "KaCO",
+  "description": "All kinds of beverages",
+  "bgColor": "#fffff"
+}"]
+2026-01-06T10:55:52.653+07:00 TRACE 18776 --- [billingsoftware] [http-nio-8080-exec-1] o.s.web.method.HandlerMethod             : Arguments: [{
+  "name": "KaCO",
+  "description": "All kinds of beverages",
+  "bgColor": "#fffff"
+}, org.springframework.web.multipart.support.StandardMultipartHttpServletRequest$StandardMultipartFile@13680c72]
+2026-01-06T10:55:57.308+07:00 DEBUG 18776 --- [billingsoftware] [http-nio-8080-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-01-06T10:55:57.315+07:00 TRACE 18776 --- [billingsoftware] [http-nio-8080-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Writing [CategoryResponse(categoryId=8ddbc0e3-4ecc-450e-b539-3076c0e2f763, name=KaCO, description=All kinds of beverages, bgColor=#fffff, createdAt=2026-01-06 10:55:57.203156, updatedAt=2026-01-06 10:55:57.203156, imageUrl=https://res.cloudinary.com/dadubkbtd/image/upload/v1767671752/t4lfzssr8zdhjmhhbpzt.png)]
+2026-01-06T10:55:57.356+07:00 TRACE 18776 --- [billingsoftware] [http-nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerAdapter : Applying default cacheSeconds=-1
+2026-01-06T10:55:57.356+07:00 TRACE 18776 --- [billingsoftware] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : No view rendering, null ModelAndView returned.
+2026-01-06T10:55:57.360+07:00 DEBUG 18776 --- [billingsoftware] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 201 CREATED, headers={masked}

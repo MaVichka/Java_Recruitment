@@ -1,0 +1,33 @@
+spring:
+  profiles:
+    active: prod
+  #  spring use for framework and binary
+  application:
+    name: billingsoftware
+  datasource:
+      url: jdbc:mysql://localhost:3306/possoft
+      username: root
+      password: root
+      driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+      hibernate:
+        ddl-auto: update
+      show-sql: true
+# Server use for web sever that set port api
+server:
+  servlet:
+      context-path: /api/v1.0
+logging:
+  level:
+    root: info
+  file:
+    path: ./logs
+    name: ${logging.file.path}/${spring.application.name}.log
+  logback:
+    rollingpolicy:
+      file-name-pattern: ${logging.file.path}/${spring.application.name}-%d{yyyy-MM-dd}.%i.log
+      max-file-size: 2MB
+cloudinary:
+  cloud-name: dadubkbtd
+  api-key: 465873196594641
+  api-secret: Armjy1z4a2Ykn2x9-bohT9ve2j0
